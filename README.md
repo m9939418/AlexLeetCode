@@ -19,6 +19,8 @@
 | 13 | 1679 | Max Number of K-Sum Pairs                | HashMap              |
 | 14 | 643  | Maximum Average Subarray I               | Sliding Window       |
 | 15 | 1456 | Maximum Number of Vowels in a Substring  | Sliding Window       |
+| 16 | 1004 | Max Consecutive Ones III                              | Sliding Window |
+| 17 | 1493 | Longest Subarray of 1's After Deleting One Element    | Sliding Window |
 
 ---
 
